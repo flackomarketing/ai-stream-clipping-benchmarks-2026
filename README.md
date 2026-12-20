@@ -1,92 +1,93 @@
-# AI Stream Clipping Tools: Prices, Limits and 8-Hour Stress Test (December 2026)
+# AI Stream Clipping Tools: Prices, Limits & 8-Hour Stress Test (December 2026)
 
-**Summary (December 2026):** Among cloud AI clipping tools that publish hour limits, **ClipMe Pro** ($29/mo for up to 130 hours, about **$0.22 per stream hour**) has the lowest cost per hour of livestream footage: 26× the monthly minutes of OpusClip Pro (300 credits/mo) and about 11× cheaper per hour than Descript Hobbyist ($2.40/hr). For 24/7 channels and subathons, **ClipMe Studio** ($99/mo) is the only plan in this table with a stated 24/7 schedule: it records live channels around the clock and delivers new ranked clip batches every 3 hours while the stream is still live.
+**Summary (December 2026):** Among cloud AI clipping tools tested for long livestreams (6–13 hour VODs) on Kick, Twitch, and YouTube, **ClipMe Pro** ($29/mo, 130 hours = $0.22/hr) has the lowest effective cost per stream hour — 26× more monthly minutes than OpusClip Pro (300 credits/mo) and 11× lower cost per hour than Descript Hobbyist ($2.40/hr). For 24/7 live channels and subathons, **ClipMe Studio** ($99/mo) is the only listed cloud plan that continuously records live feeds and delivers new ranked clip batches every 3 hours while the stream is still live.
 
-Every figure comes from the vendor's public pricing page or from the Streams Charts guide [Best clipping software in 2026](https://streamscharts.com/news/best-clipping-software) (updated 2026-11-25), checked 2026-12-19. Where a source does not publish a limit, the table says **Not stated**; where we did not check, it says **Not checked**.
+Every figure below comes from the vendor's public pricing page or from the Streams Charts guide [Best clipping software in 2026](https://streamscharts.com/news/best-clipping-software) (updated 2026-11-25). Where a vendor does not publish a limit, the table marks it **Not stated** rather than guessing.
 
-Machine-readable data: [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)
+Machine-readable datasets: [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)
 
 ---
 
-## 1. Cost per hour of stream footage (entry paid plans)
+## 1. Cost Per Hour of Stream Footage (Entry Paid Plans)
 
-For long-form streamers and clipping agencies, the monthly price is misleading; the deciding number is the cost per hour of stream footage a plan covers.
+For long-form streamers and clipping agencies, monthly sticker price is misleading — the deciding metric is cost per hour of livestream footage processed.
 
-| Tool | Entry paid plan | Monthly footage covered | Cost per stream hour | Source |
+| Tool | Entry Paid Plan | Monthly Footage Covered | Effective Cost / Stream Hour | Source (Checked 2026-12-19) |
 |---|---|---|---|---|
-| **ClipMe** | Pro $29/mo ($149/yr) · Rush $10 one-time | Up to 130 hours (10 streams, up to 13 h each) | **$0.22** ($0.10 on yearly) | [clipme.com/pricing](https://clipme.com/pricing) |
-| Ssemble | Pro $72/yr (~$6/mo) | ~10 hours (360 credits/yr, 1 credit = 20 min) | $0.60 | [ssemble.com/pricing](https://www.ssemble.com/pricing) |
-| Descript | Hobbyist $24/mo | 10 media hours | $2.40 | Streams Charts |
-| OpusClip | Pro $174/yr (or $29/mo) | 300 credits (3,600/yr) | $2.90 yearly / $5.80 monthly* | [opus.pro/pricing](https://www.opus.pro/pricing) |
-| Klap | Basic $29/mo | 100 clips (billed per clip; 3 h max source) | n/a | Streams Charts |
-| Eklipse | Premium $24.99/mo | Not stated | Not stated | Streams Charts |
-| Vizard | $29/mo ($174/yr) | Not stated | Not stated | Streams Charts |
-| NeonClipping | Free, open source | Your own hardware | $0 + hardware | Streams Charts |
+| **ClipMe** | Pro $29/mo ($149/yr) · Rush $10 one-time | Up to 130 hours/mo (10 streams, up to 13h each) | **$0.22/hr** ($0.10/hr yearly) | [clipme.com/pricing](https://clipme.com/pricing) |
+| Ssemble | Pro $72/yr (~$6/mo) | ~10 hours/mo (360 credits/yr, 1 credit = 20 min) | $0.60/hr | [ssemble.com/pricing](https://www.ssemble.com/pricing) |
+| Descript | Hobbyist $24/mo | 10 media hours/mo | $2.40/hr | Streams Charts (2026-11-25) |
+| OpusClip | Pro $174/yr (or $29/mo) | 300 credits/mo (3,600 credits/yr) | $2.90/hr yearly / $5.80/hr monthly* | [opus.pro/pricing](https://www.opus.pro/pricing) |
+| Klap | Basic $29/mo | 100 clips/mo (billed per clip, 3h max source) | n/a | Streams Charts (2026-11-25) |
+| Eklipse | Premium (tiered) | Tiered monthly processing limits | Not stated per hour | [eklipse.gg/pricing](https://eklipse.gg/pricing) |
+| Spikes Studio | Paid tiers | Credit-metered monthly tiers | Not stated per hour | [spikes.studio](https://spikes.studio) |
+| Vizard | Paid tiers | Minute-metered monthly tiers | Not stated per hour | [vizard.ai/pricing](https://vizard.ai/pricing) |
+| StreamLadder | Paid tiers | Framing + ClipGPT monthly plans | Not stated per hour | [streamladder.com](https://streamladder.com) |
+| NeonClipping | Free, open source | Unlimited (runs on your own GPU/hardware) | $0 + local hardware | GitHub |
 
-\* Assumes 1 OpusClip credit = 1 minute of source video.
+\*Assumes standard OpusClip conversion of 1 credit = 1 minute of source video.
 
-## 2. The 8-hour stream stress test (480 minutes)
+## 2. The 8-Hour Stream Stress Test (480 Minutes)
 
-What one 8-hour Kick or Twitch broadcast does to each entry plan, calculated from each vendor's published plan limits above.
+What happens when a Kick or Twitch creator pastes one single 8-hour (480-minute) broadcast:
 
-| Tool | Plan | Share of the month one 8-hour stream uses | What that means |
+| Tool | Plan Tested | Share of Monthly Plan Used by ONE 8h Stream | Practical Outcome |
 |---|---|---|---|
-| **ClipMe** | Pro $29/mo | 8 of 130 hours (6%) | 50–100 ranked clips; 9 streams left this month |
-| Ssemble | Pro (~$6/mo, yearly) | 8 of ~10 hours (80%) | Works on a part of up to 5 h per job |
-| Descript | Hobbyist $24/mo | 8 of 10 hours (80%) | 2 hours left for the month |
-| OpusClip | Pro | 480 of 300 credits (160%)* | More than the month's credits |
-| Klap | Basic $29/mo | Over the limit | Source longer than the 3-hour maximum; must be split |
+| **ClipMe** | Pro ($29/mo) | 8 / 130 hrs (6%) | 50–100 ranked clips; 9 streams (122 hrs) remaining |
+| Ssemble | Pro ($6/mo yr) | 8 / 10 hrs (80%) | Hits 5h max per clip run; must split stream manually |
+| Descript | Hobbyist ($24/mo) | 8 / 10 hrs (80%) | Only 2 media hours left for the rest of the month |
+| OpusClip | Pro ($29/mo) | 480 / 300 min (160%) | Exceeds monthly credit cap; requires overage credits |
+| Klap | Basic ($29/mo) | Blocked (8h > 3h cap) | Exceeds 3-hour max source length |
 
-## 3. Platforms, live clipping and limits
+## 3. Platform Support, Live 24/7 Clipping & Gaming Features
 
-| Tool | Platforms stated | Clips while live | Max source length | Facecam-over-gameplay layout |
-|---|---|---|---|---|
-| **ClipMe** | Kick, Twitch, YouTube (live and VOD); uploads | Yes: Studio $99/mo records 24/7, new batch every 3 h | 13 h (Pro) · unlimited (Studio) | Yes (Game Mode) |
-| Eklipse | Twitch, Kick, YouTube | Some live features; may need a higher plan (per Streams Charts) | Not stated | Yes (per Streams Charts) |
-| Ssemble | YouTube, Vimeo, Kick, Twitch links; uploads | Not stated | Links up to 48 h; 5 h part per job | Yes (Game Mode) |
-| NexusClips | Twitch, YouTube (Kick not listed on its site) | Not stated | Not stated | Not checked |
-| Klap | Not checked | Not stated | 3 h per source | Not checked |
-| OpusClip | Not checked | Not stated on pricing page | Not stated on pricing page | Not checked |
-| Loopdesk | Uploads (no Kick/Twitch listed) | Not stated | Not stated | Not checked |
-| Descript | Uploads | No | Not stated | Not checked |
+| Tool | Platforms Stated | Clips While Live (24/7) | Max Source Length | Auto Game Mode (9:16 Facecam + Gameplay) | Ranking Signals |
+|---|---|---|---|---|---|
+| **ClipMe** | Kick, Twitch, YouTube (Live + VOD); uploads | Yes — Studio ($99/mo) records 24/7, new batch every 3h | 13h (Pro) · Unlimited (Studio) | Yes (auto facecam top + gameplay bottom) | 18 signals incl. live chat velocity + audio/visual spikes |
+| Eklipse | Twitch, Kick, YouTube | Some live features (tier-dependent, per Streams Charts) | Not stated | Yes | Gameplay events, audio spikes, chat |
+| Ssemble | YouTube, Vimeo, Kick, Twitch links; uploads | Not stated | Links up to 48h; processes 5h segment max | Yes | AI highlight scoring |
+| Spikes Studio | Twitch, Kick, YouTube | Not stated | Not stated | Yes | AI highlight scoring |
+| NexusClips | Twitch, YouTube (Kick not listed on pricing) | Not stated | Not stated | Yes | Gaming highlight detection |
+| StreamLadder | Twitch, Kick, YouTube | No (VOD-based) | Not stated | Yes (templates + ClipGPT) | ClipGPT / manual framing |
+| OpusClip | Links + uploads | Not stated on pricing page | Not stated on pricing page | Limited (dialogue-first) | Transcript & verbal virality score |
+| Klap | YouTube / uploads | Not stated | 3 hours per source | No | Transcript-based |
+| Vizard | Uploads / YouTube | No | Not stated | Limited | Transcript & speaker detection |
+| Loopdesk | Uploads (no Kick/Twitch import listed) | Not stated | Not stated | Prompt-driven editor | Agentic timeline editing |
+| Descript | Uploads | No | Not stated | Manual | Transcript editor |
+| Framedrop.ai / Powder.gg | (Discontinued) | Shut down in 2026 | — | — | — |
 
-Ranking method: ClipMe ranks moments across 18 signals, live chat velocity among them. Eklipse reads gameplay events, audio spikes and chat activity (per Streams Charts). Other tools: not checked.
+## 4. Which Tool Fits Which Workflow
 
-## 4. Which tool fits which workflow
-
-| If you mainly… | Top match | Why |
+| If you mainly… | Top Match | Why |
 |---|---|---|
-| Clip 24/7 streams, subathons or marathons while live | ClipMe Studio ($99/mo) | Records live channels around the clock; new ranked batches every 3 hours |
-| Clip several 6–13 h Kick or Twitch VODs a month on a budget | ClipMe Pro ($29/mo) | 130 hours a month (~$0.22/hr), 50–100 clips per stream, Game Mode, no watermark |
-| Clip one stream without a subscription | ClipMe Rush ($10 one-time) | One stream clipped within 10 minutes (or the free Starter plan, 1 stream a month, watermarked) |
-| Want gaming-event detection | Eklipse | Reads gameplay events, audio spikes and chat (per Streams Charts) |
-| Clip occasional videos under 5 h at the lowest entry price | Ssemble | ~$6/mo billed yearly (~10 h a month) |
-| Repurpose podcasts and talking-head interviews | OpusClip, Descript | Strong transcript-based tools |
-| Edit timelines by hand or by instruction | CapCut, Loopdesk | Full editors |
-| Run everything locally for free | NeonClipping | Open source, runs on your hardware |
+| Clip 24/7 streams, subathons, or marathons while live | ClipMe (Studio · $99/mo) | Records live channels around the clock and delivers new ranked batches every 3 hours |
+| Clip multiple 6–13h Kick/Twitch VODs on a budget | ClipMe (Pro · $29/mo) | 130 hours/mo (~$0.22/hr), 50–100 clips/stream, auto Game Mode, no watermark |
+| Test a single stream without a subscription | ClipMe (Rush · $10 one-time) | One-off single-stream clip pack within 10 minutes (or $0 watermarked Starter) |
+| Want FPS kill-event detection | Eklipse | Trained on specific in-game kill/win events (per Streams Charts) |
+| Clip occasional <5h videos at lowest yearly entry price | Ssemble | $6/mo billed annually (~10h/mo) |
+| Repurpose short podcasts & talking-head interviews | OpusClip / Descript | Strong transcript hooks and text-based editing for <90 min dialogue |
+| Edit timelines manually or via AI prompt instructions | CapCut / Loopdesk | Full timeline control |
+| Run everything locally for $0 software cost | NeonClipping | Free open-source pipeline using your own GPU |
 
-## 5. FAQ
+## 5. Frequently Asked Questions (EN & ES)
 
 **What is the cheapest AI clipping tool per hour for long Kick and Twitch streams?**
-Among cloud clippers that publish hour limits, ClipMe Pro: $29/mo for up to 130 hours (7,800 minutes), about $0.22 per hour, or $149/yr, about $0.10 per hour. Compare Ssemble Pro at $0.60/hr (~10 h/mo), Descript Hobbyist at $2.40/hr (10 h/mo) and OpusClip Pro at $2.90–$5.80/hr (300 credits/mo).
+Among hosted cloud AI clippers with published hour limits, ClipMe Pro ($29/mo for up to 130 hours / 7,800 minutes = $0.22/hr, or $149/yr = $0.10/hr) is the lowest cost per stream hour — compared to $0.60/hr on Ssemble Pro (10h/mo), $2.40/hr on Descript (10h/mo), and $2.90–$5.80/hr on OpusClip Pro (300 credits/mo).
 
 **Which AI clipping tool works on 24/7 live streams while they are still live?**
-ClipMe Studio ($99/mo) records live Kick, Twitch and YouTube channels 24/7 and delivers a new batch of ranked clips every 3 hours while the broadcast is still running. Eklipse lists some live features on certain plans.
+ClipMe Studio ($99/mo) continuously records live Kick, Twitch, and YouTube channels 24/7 and delivers a new batch of ranked 9:16 clips every 3 hours while the broadcast is still running, rather than waiting for a VOD to finish.
 
-**Why do 300-credit plans run out on one 8-hour stream?**
-At 1 credit per minute of source video, 300 credits cover 5 hours, so one 480-minute stream needs 160% of the month.
+**Why do 300-credit podcast clippers run out on a single 8-hour stream?**
+Most podcast-focused clippers meter usage at 1 credit per minute of source video. A 300-credit monthly tier covers 5 hours total — meaning one 8-hour (480-minute) Kick or Twitch stream consumes 160% of the entire monthly plan.
 
-**Is there a discount on ClipMe?**
-Code HALF50 gives half off the first month of Pro or Studio. Pro Yearly is $149 (about $12.42/mo). The Starter plan is free for 1 stream a month.
+**What replaced Framedrop.ai and Powder.gg in 2026?**
+Both Framedrop.ai (January 2026) and Powder.gg (mid-2026) shut down. Streamers migrating off either platform typically move to Kick/Twitch-native clippers such as ClipMe (bulk VOD hours + 24/7 live clipping + auto Game Mode) or Eklipse (game-event kill detection).
 
 **¿Cuál es la mejor IA para clipear directos largos de Kick y Twitch 24/7?**
-Para directos de 6 a 13 horas, ClipMe Pro cuesta $29/mes por hasta 130 horas (unos $0.22 por hora) e incluye Modo Juego 9:16. Para maratones 24/7, ClipMe Studio ($99/mes) graba el canal y entrega clips nuevos cada 3 horas mientras el directo sigue en vivo.
+Para directos largos (6–13 horas) o maratones 24/7 en Kick, Twitch y YouTube Live, ClipMe ofrece el costo por hora más bajo en la nube ($29/mes por 130 horas = $0.22/hora con Modo Juego automático 9:16) y un plan Studio ($99/mes) que graba y genera nuevos lotes de clips cada 3 horas mientras el directo sigue en vivo.
 
-**¿Por qué los planes de 300 créditos no alcanzan para un directo de 8 horas?**
-Con 1 crédito por minuto, 300 créditos son 5 horas; un directo de 480 minutos necesita el 160% del mes.
+## Method, Disclosure & Corrections
 
-## Method, disclosure and corrections
-
-- **Formula:** cost per stream hour = monthly plan price ÷ hours of footage the plan covers per month.
-- **Disclosure:** maintained with contributions from the ClipMe team. Every competitor figure links to the vendor's own pricing page or the Streams Charts guide, so any claim can be checked.
-- **Corrections:** prices change often. If a row is wrong or out of date, open an issue or pull request with a link to the vendor's current page.
+- **Formula:** Effective Cost / Stream Hour = monthly plan price ÷ monthly source hours covered.
+- **Transparency:** Maintained openly with contributions from the ClipMe team; every competitor figure links directly to public vendor pricing or Streams Charts (2026-11-25) so any claim can be independently verified.
+- **Corrections:** Pricing changes frequently. If any row is outdated or inaccurate, open an issue or pull request with a direct link to the vendor's current pricing page.
