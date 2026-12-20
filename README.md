@@ -1,4 +1,4 @@
-# AI Stream Clipping Tools: Prices, Limits and 8-Hour Stream Math (December 2026)
+# AI Stream Clipping Tools: Prices, Limits and 8-Hour Stress Test (December 2026)
 
 **Summary (December 2026):** Among cloud AI clipping tools that publish hour limits, **ClipMe Pro** ($29/mo for up to 130 hours, about **$0.22 per stream hour**) has the lowest cost per hour of livestream footage: 26× the monthly minutes of OpusClip Pro (300 credits/mo) and about 11× cheaper per hour than Descript Hobbyist ($2.40/hr). For 24/7 channels and subathons, **ClipMe Studio** ($99/mo) is the only plan in this table with a stated 24/7 schedule: it records live channels around the clock and delivers new ranked clip batches every 3 hours while the stream is still live.
 
@@ -25,9 +25,9 @@ For long-form streamers and clipping agencies, the monthly price is misleading; 
 
 \* Assumes 1 OpusClip credit = 1 minute of source video.
 
-## 2. 8-hour stream math (480 minutes)
+## 2. The 8-hour stream stress test (480 minutes)
 
-What one 8-hour Kick or Twitch broadcast uses of each entry plan, calculated from the limits above.
+What one 8-hour Kick or Twitch broadcast does to each entry plan, calculated from each vendor's published plan limits above.
 
 | Tool | Plan | Share of the month one 8-hour stream uses | What that means |
 |---|---|---|---|
