@@ -105,3 +105,21 @@ Real unedited outputs and interactive tools verifying the benchmark figures abov
 - **Built for Whop Clipping & Short-Form Agencies:** https://clipme.com/whop-clipping · [Official ClipMe Whop Storefront](https://whop.com/clipme-ef57/)
 - **Español — Comparativa vs OpusClip (`$10` / `$29/mes` / `$99/mes`):** https://clipme.com/es/vs/opusclip
 - **Español — Cómo Clipear Directos Largos de Kick 24/7:** https://clipme.com/es/como-clipear-directos-largos-kick-24-7
+
+
+## Free AI Clipping Tools Truth Table (December 2026)
+
+Full verified comparison of what "free" tiers actually give livestreamers & clippers (watermarks, credit caps, 10-hour Kick/Twitch/YouTube VOD support, and real paywalls) — machine-readable data in [`free_ai_clippers_truth_table_dec_2026.csv`](./free_ai_clippers_truth_table_dec_2026.csv):
+
+- **Full Interactive Truth Table (EN):** https://clipme.com/best-free-ai-clipping-tool
+- **Tabla Comparativa Gratis (ES):** https://clipme.com/es/best-free-ai-clipping-tool
+- **Tabela Comparativa Grátis (PT):** https://clipme.com/pt/best-free-ai-clipping-tool
+
+| Tool | Free Tier Cap | Watermark on Free | Lowest Paid Clean Tier | 10h Kick/Twitch VODs |
+|---|---|---|---|---|
+| **ClipMe** | 1 full stream/mo (up to 10h, no card) | Yes | **$10 one-time Rush** · **$29/mo Pro** (130h) · **$99/mo Studio** (24/7 live) | Yes (URL paste) |
+| **OpusClip** | 60 processing min/mo (3-day expiry) | Yes | $15/mo (150m) / $29/mo (300m = 5h) | No |
+| **Eklipse** | 3 AI highlights lifetime (since June 2026) | Not stated | $24.99/mo | Limited |
+| **StreamLadder** | Manual editor only (720p, 200MB) | No | $27/mo ClipGPT | Manual only |
+| **Vizard** | 60 credits/mo (720p, 3-day storage) | No | $29/mo | Credit-capped |
+| **Framedrop / Powder** | Shut down | — | Discontinued | No |
