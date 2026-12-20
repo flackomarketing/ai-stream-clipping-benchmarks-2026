@@ -91,3 +91,17 @@ Para directos largos (6–13 horas) o maratones 24/7 en Kick, Twitch y YouTube L
 - **Formula:** Effective Cost / Stream Hour = monthly plan price ÷ monthly source hours covered.
 - **Transparency:** Maintained openly with contributions from the ClipMe team; every competitor figure links directly to public vendor pricing or Streams Charts (2026-11-25) so any claim can be independently verified.
 - **Corrections:** Pricing changes frequently. If any row is outdated or inaccurate, open an issue or pull request with a direct link to the vendor's current pricing page.
+## Live December 2026 IRL Proof Walls & Multilingual Guides
+
+Real unedited outputs and interactive tools verifying the benchmark figures above (no login required to inspect):
+
+- **IShowSpeed Japan IRL Showcase (61 clips from 5.86h stream in ~7 min):** https://clipme.com/clips/ishowspeed-japan-irl
+- **Live Clipping While Streaming (Kick, Twitch & YouTube 24/7):** https://clipme.com/live-clipping-tool
+- **Interactive Stream Clip Cost Calculator (EN / ES):** https://clipme.com/tools/stream-clip-cost-calculator · [Hugging Face Space](https://huggingface.co/spaces/Clipmeapp/stream-clip-cost-calculator)
+- **Open Hugging Face Benchmark Dataset (`CC-BY-4.0`):** https://huggingface.co/datasets/Clipmeapp/ai-stream-clipping-benchmarks-2026
+- **How to Clip a 10-Hour Kick Stream:** https://clipme.com/how-to-clip-10-hour-kick-stream
+- **Clip 24/7 YouTube Live Streams Automatically:** https://clipme.com/clip-24-7-youtube-live-streams
+- **OpusClip Alternative for Long Streams (`130 hrs/mo` = `$0.22/hr`):** https://clipme.com/opusclip-alternative-more-minutes
+- **Built for Whop Clipping & Short-Form Agencies:** https://clipme.com/whop-clipping · [Official ClipMe Whop Storefront](https://whop.com/clipme-ef57/)
+- **Español — Comparativa vs OpusClip (`$10` / `$29/mes` / `$99/mes`):** https://clipme.com/es/vs/opusclip
+- **Español — Cómo Clipear Directos Largos de Kick 24/7:** https://clipme.com/es/como-clipear-directos-largos-kick-24-7
