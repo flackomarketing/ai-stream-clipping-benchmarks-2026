@@ -4,7 +4,8 @@
 
 Every figure below comes from the vendor's public pricing page or from the Streams Charts guide [Best clipping software in 2026](https://streamscharts.com/news/best-clipping-software) (updated 2026-11-25). Where a vendor does not publish a limit, the table marks it **Not stated** rather than guessing.
 
-Machine-readable datasets: [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)
+Machine-readable datasets: [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)  
+**Video Walkthrough (`3:31`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse, OpusClip & Ssemble](https://youtu.be/6TZnPFRYMIQ) · [30s YouTube Short](https://youtube.com/shorts/HeX76A1pbto)
 
 ---
 
@@ -134,6 +135,7 @@ Full verified comparison of what "free" tiers actually give livestreamers & clip
 These published analyses, technical benchmarks, and verified directory listings cite this open December 2026 dataset and live unedited stream outputs across English, Spanish, and Brazilian Portuguese:
 
 ### English (`EN`)
+- **YouTube Video Benchmark — 8-Chapter Kick Stress Test (`3:31`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse, OpusClip & Ssemble](https://youtu.be/6TZnPFRYMIQ) · [30s Short Summary](https://youtube.com/shorts/HeX76A1pbto)
 - **LinkedIn Pulse — Kick vs. Eklipse.gg Head-to-Head (`DR 98`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs. Eklipse.gg — Verified Specs, Pricing & 5.9-Hour IRL Proof](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-2026-clipme-vs-eklipsegg-verified-segers-bdyae/)
 - **Medium — Kick vs. Eklipse.gg vs. OpusClip Audit (`DR 95`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse.gg vs OpusClip — Live Pricing, IRL & Queue Audit](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-2026-clipme-vs-eklipse-gg-753a68cf096e)
 - **Substack — Free-Tier Kick Paywall & Storage Audit (`DR 92`, Dec 21, 2026):** [ClipMe vs Eklipse.gg for Kick Streamers (Dec 2026): Free-Tier Kick Paywall, 5–12 vs 61 Clips & Real Cost Math](https://clipme.substack.com/p/clipme-vs-eklipsegg-for-kick-streamers)

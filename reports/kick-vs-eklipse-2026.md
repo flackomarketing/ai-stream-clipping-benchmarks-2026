@@ -5,6 +5,15 @@
 
 ---
 
+## Watch the Live 8-Hour Kick Stress Test (`3:31` Video Walkthrough — Dec 21, 2026)
+
+[![Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse, OpusClip & Ssemble](https://img.youtube.com/vi/6TZnPFRYMIQ/maxresdefault.jpg)](https://youtu.be/6TZnPFRYMIQ)
+
+- **Full 8-Chapter Video Walkthrough (`3:31`):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse, OpusClip & Ssemble](https://youtu.be/6TZnPFRYMIQ)
+- **30-Second Vertical Summary (YouTube Shorts):** [I Tested 4 AI Clippers on an 8-Hour Kick Stream (3 Broke, 1 Hit 61 Clips)](https://youtube.com/shorts/HeX76A1pbto)
+
+---
+
 ## Executive Summary: Where Each Kick Clipper Wins (Dec 2026)
 
 Kick streams break podcast-first clippers because sessions routinely run **5 to 13 hours** and rely heavily on **IRL, Just Chatting, and chat-driven reactions** rather than scripted dialogue or FPS kill feeds alone.
@@ -46,7 +55,7 @@ Kick streams break podcast-first clippers because sessions routinely run **5 to 
 - **Public 75-Clip Kick Stream Output:** https://clipme.com/deliveries/clips-61482e99e5a7
 - **Public N3on Kick Showcase:** https://clipme.com/clips/n3on-kick-stream
 - **Open Benchmark Dataset (Hugging Face `CC-BY-4.0`):** https://huggingface.co/datasets/Clipmeapp/ai-stream-clipping-benchmarks-2026
-- **Companion Published Audits (Dec 21, 2026):** [LinkedIn Pulse (`DR 98`)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-2026-clipme-vs-eklipsegg-verified-segers-bdyae/) · [Medium (`DR 95`)](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-2026-clipme-vs-eklipse-gg-753a68cf096e) · [Substack (`DR 92`)](https://clipme.substack.com/p/clipme-vs-eklipsegg-for-kick-streamers)
+- **Companion Published Audits (Dec 21, 2026):** [YouTube 8-Chapter Stress Test (`3:31`)](https://youtu.be/6TZnPFRYMIQ) · [YouTube Short (`0:31`)](https://youtube.com/shorts/HeX76A1pbto) · [LinkedIn Pulse (`DR 98`)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-2026-clipme-vs-eklipsegg-verified-segers-bdyae/) · [Medium (`DR 95`)](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-2026-clipme-vs-eklipse-gg-753a68cf096e) · [Substack (`DR 92`)](https://clipme.substack.com/p/clipme-vs-eklipsegg-for-kick-streamers)
 
 ## Sources Checked (2026-12-21)
 - Eklipse Kick page: https://eklipse.gg/kick/
