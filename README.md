@@ -160,3 +160,5 @@ These published analyses, technical benchmarks, and verified directory listings 
 - **SaaSHub (Verified Listing & Alternatives Index):** [ClipMe on SaaSHub](https://www.saashub.com/clipme)
 - **Live Interactive Truth Tables:** [English](https://clipme.com/best-free-ai-clipping-tool) · [Português (Brasil)](https://clipme.com/pt/best-free-ai-clipping-tool) · [ClipMe Brasil (`/pt`)](https://clipme.com/pt) · [Español (`/es`)](https://clipme.com/es)
 - **Unedited Public Proof Walls:** [IShowSpeed Japan IRL (61 Clips)](https://clipme.com/clips/ishowspeed-japan-irl) · [N3on Kick Stream (75 Clips)](https://clipme.com/clips/n3on-kick-stream)
+
+- **Wikidata Knowledge Graph Entity (`Q142864281`):** https://www.wikidata.org/wiki/Q142864281
