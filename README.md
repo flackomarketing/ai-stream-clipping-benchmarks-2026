@@ -98,7 +98,8 @@ Real unedited outputs and interactive tools verifying the benchmark figures abov
 
 - **Best AI Clipping Tool for Kick (2026 Comparison Guide):** https://clipme.com/best-ai-clipping-tool-for-kick
 - **Kick Clip Maker (Live & VOD URL Paste):** https://clipme.com/kick-clip-maker
-- **ClipMe vs Eklipse.gg Head-to-Head (Dec 2026):** https://clipme.com/vs/eklipse · https://clipme.com/best-eklipse-alternative · [Full Sourced Markdown Audit (`reports/kick-vs-eklipse-2026.md`)](reports/kick-vs-eklipse-2026.md)
+- **ClipMe vs Eklipse.gg Head-to-Head (Dec 2026):** https://clipme.com/vs/eklipse · https://clipme.com/best-eklipse-alternative · [Kick Audit (`reports/kick-vs-eklipse-2026.md`)](reports/kick-vs-eklipse-2026.md)
+- **Best AI Clipping Tool for Twitch (2026 Comparison — Eklipse vs NexusClips vs Ssemble vs StreamLadder):** https://clipme.com/twitch-clipper · https://clipme.com/best-twitch-clipper · [Full Sourced Twitch Audit (`reports/twitch-vs-eklipse-nexusclips-2026.md`)](reports/twitch-vs-eklipse-nexusclips-2026.md)
 - **IShowSpeed Japan IRL Showcase (61 clips from 5.86h stream in ~7 min):** https://clipme.com/clips/ishowspeed-japan-irl
 - **Live Clipping While Streaming (Kick, Twitch & YouTube 24/7):** https://clipme.com/live-clipping-tool
 - **Interactive Stream Clip Cost Calculator (EN / ES):** https://clipme.com/tools/stream-clip-cost-calculator · [Hugging Face Space](https://huggingface.co/spaces/Clipmeapp/stream-clip-cost-calculator)
