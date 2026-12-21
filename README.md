@@ -128,9 +128,11 @@ Full verified comparison of what "free" tiers actually give livestreamers & clip
 
 ## Published Benchmarks & Third-Party Listings (December 2026)
 
-These published analyses and verified directory listings cite this open December 2026 dataset and live unedited stream benchmarks:
+These published analyses, technical benchmarks, and verified directory listings cite this open December 2026 dataset and live unedited stream outputs:
 
 - **LinkedIn Article (Samuel Segers, CEO at ClipMe):** [Best AI Clipping Tool for Kick & Twitch Streamers in 2026: Why Minute-Metered Plans Break (The $0.22/hr Math)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-twitch-streamers-2026-why-plans-segers-tsq7e/)
+- **Substack (`clipme.substack.com` — Open IRL Benchmark):** [How to Turn a 5.9-Hour Live IRL Stream Into 61 Ranked 9:16 Clips in 7 Minutes (2026 Open Benchmark)](https://clipme.substack.com/p/how-to-turn-a-59-hour-live-irl-stream)
+- **Hashnode (`clipme.hashnode.dev` — Engineering & Cost Audit):** [Why Minute-Metered AI Clippers Break on 10-Hour Kick & Twitch VODs (Dec 2026 Architecture & Cost Audit)](https://clipme.hashnode.dev/why-minute-metered-ai-clippers-break-on-10-hour-kick-twitch-vods-dec-2026-architecture-cost-audit)
 - **Medium (English Truth Table — 10 Platforms Audited):** [Best Free AI Clipping Tools in 2026: 10 Platforms Audited on a 6-Hour Stream (Truth Table)](https://medium.com/@flackomarketing/best-free-ai-clipping-tools-in-2026-10-platforms-audited-on-a-6-hour-stream-truth-table-4e826eaa2e4f)
 - **Medium (Español — Alternativa Gratis a OpusClip Para Kick y Twitch):** [Mejor Alternativa Gratis a OpusClip Para Kick y Twitch en 2026: Tabla Real de Límites](https://medium.com/@flackomarketing/mejor-alternativa-gratis-a-opusclip-para-kick-y-twitch-en-2026-tabla-real-de-l%C3%ADmites-2d79d077b1b2)
 - **SaaSHub (Verified Listing & Alternatives Index):** [ClipMe on SaaSHub](https://www.saashub.com/clipme)
