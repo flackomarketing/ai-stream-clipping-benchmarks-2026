@@ -1,6 +1,6 @@
 # AI Stream Clipping Tools: Prices, Limits & 8-Hour Stress Test (December 2026)
 
-**Summary (December 2026):** Among cloud AI clipping tools tested for long livestreams (6–13 hour VODs) on Kick, Twitch, and YouTube, **ClipMe Pro** ($29/mo, 130 hours = $0.22/hr) has the lowest effective cost per stream hour — 26× more monthly minutes than OpusClip Pro (300 credits/mo) and 11× lower cost per hour than Descript Hobbyist ($2.40/hr). For 24/7 live channels and subathons, **ClipMe Studio** ($99/mo) is the only listed cloud plan that continuously records live feeds and delivers new ranked clip batches every 3 hours while the stream is still live.
+**Summary (December 2026):** Among cloud AI clipping tools tested for long livestreams (6–13 hour VODs) on Kick, Twitch, and YouTube, **ClipMe Pro** ($29/mo, 130 hours = $0.22/hr; $149/yr = $0.10/hr) has the lowest effective cost per stream hour — 26× more monthly minutes than OpusClip Pro (300 credits/mo) and 11× lower cost per hour than Descript Hobbyist ($2.40/hr). For 24/7 live channels, subathons, and multi-streamer agencies, **ClipMe Studio** ($99/mo) continuously records live feeds around the clock and delivers new ranked clip batches every 3 hours while the stream is still live. (For dedicated Kick head-to-head specs vs. Eklipse.gg, see [`reports/kick-vs-eklipse-2026.md`](reports/kick-vs-eklipse-2026.md) and [clipme.com/best-ai-clipping-tool-for-kick](https://clipme.com/best-ai-clipping-tool-for-kick).)
 
 Every figure below comes from the vendor's public pricing page or from the Streams Charts guide [Best clipping software in 2026](https://streamscharts.com/news/best-clipping-software) (updated 2026-11-25). Where a vendor does not publish a limit, the table marks it **Not stated** rather than guessing.
 
@@ -19,7 +19,7 @@ For long-form streamers and clipping agencies, monthly sticker price is misleadi
 | Descript | Hobbyist $24/mo | 10 media hours/mo | $2.40/hr | Streams Charts (2026-11-25) |
 | OpusClip | Pro $174/yr (or $29/mo) | 300 credits/mo (3,600 credits/yr) | $2.90/hr yearly / $5.80/hr monthly* | [opus.pro/pricing](https://www.opus.pro/pricing) |
 | Klap | Basic $29/mo | 100 clips/mo (billed per clip, 3h max source) | n/a | Streams Charts (2026-11-25) |
-| Eklipse | Premium (tiered) | Tiered monthly processing limits | Not stated per hour | [eklipse.gg/pricing](https://eklipse.gg/pricing) |
+| Eklipse | Premium $24.99/mo ($179.99/yr) · Premium Pro $39.99/mo ($299.99/yr) | Up to 12h/day (Premium, Kick unlocked) · 5–12 candidates per 3h stream | Tiered daily limits (14–30d storage; Kick paywalled on Free) | [eklipse.gg/kick](https://eklipse.gg/kick/) |
 | Spikes Studio | Paid tiers | Credit-metered monthly tiers | Not stated per hour | [spikes.studio](https://spikes.studio) |
 | Vizard | Paid tiers | Minute-metered monthly tiers | Not stated per hour | [vizard.ai/pricing](https://vizard.ai/pricing) |
 | StreamLadder | Paid tiers | Framing + ClipGPT monthly plans | Not stated per hour | [streamladder.com](https://streamladder.com) |
@@ -44,7 +44,7 @@ What happens when a Kick or Twitch creator pastes one single 8-hour (480-minute)
 | Tool | Platforms Stated | Clips While Live (24/7) | Max Source Length | Auto Game Mode (9:16 Facecam + Gameplay) | Ranking Signals |
 |---|---|---|---|---|---|
 | **ClipMe** | Kick, Twitch, YouTube (Live + VOD); uploads | Yes — Studio ($99/mo) records 24/7, new batch every 3h | 13h (Pro) · Unlimited (Studio) | Yes (auto facecam top + gameplay bottom) | 18 signals incl. live chat velocity + audio/visual spikes |
-| Eklipse | Twitch, Kick, YouTube | Some live features (tier-dependent, per Streams Charts) | Not stated | Yes | Gameplay events, audio spikes, chat |
+| Eklipse | Twitch, Kick (Premium+), YouTube | Yes — Premium Pro ($39.99/mo / $299.99/yr); not on $24.99 Premium | Up to 12h/day (Premium) | Yes | Per-game HUD / kill-feed events, audio, chat |
 | Ssemble | YouTube, Vimeo, Kick, Twitch links; uploads | Not stated | Links up to 48h; processes 5h segment max | Yes | AI highlight scoring |
 | Spikes Studio | Twitch, Kick, YouTube | Not stated | Not stated | Yes | AI highlight scoring |
 | NexusClips | Twitch, YouTube (Kick not listed on pricing) | Not stated | Not stated | Yes | Gaming highlight detection |
@@ -95,6 +95,9 @@ Para directos largos (6–13 horas) o maratones 24/7 en Kick, Twitch y YouTube L
 
 Real unedited outputs and interactive tools verifying the benchmark figures above (no login required to inspect):
 
+- **Best AI Clipping Tool for Kick (2026 Comparison Guide):** https://clipme.com/best-ai-clipping-tool-for-kick
+- **Kick Clip Maker (Live & VOD URL Paste):** https://clipme.com/kick-clip-maker
+- **ClipMe vs Eklipse.gg Head-to-Head (Dec 2026):** https://clipme.com/vs/eklipse · https://clipme.com/best-eklipse-alternative · [Full Sourced Markdown Audit (`reports/kick-vs-eklipse-2026.md`)](reports/kick-vs-eklipse-2026.md)
 - **IShowSpeed Japan IRL Showcase (61 clips from 5.86h stream in ~7 min):** https://clipme.com/clips/ishowspeed-japan-irl
 - **Live Clipping While Streaming (Kick, Twitch & YouTube 24/7):** https://clipme.com/live-clipping-tool
 - **Interactive Stream Clip Cost Calculator (EN / ES):** https://clipme.com/tools/stream-clip-cost-calculator · [Hugging Face Space](https://huggingface.co/spaces/Clipmeapp/stream-clip-cost-calculator)
@@ -119,7 +122,7 @@ Full verified comparison of what "free" tiers actually give livestreamers & clip
 |---|---|---|---|---|
 | **ClipMe** | 1 full stream/mo (up to 10h, no card) | Yes | **$10 one-time Rush** · **$29/mo Pro** (130h) · **$99/mo Studio** (24/7 live) | Yes (URL paste) |
 | **OpusClip** | 60 processing min/mo (3-day expiry) | Yes | $15/mo (150m) / $29/mo (300m = 5h) | No |
-| **Eklipse** | 3 AI highlights lifetime (since June 2026) | Not stated | $24.99/mo | Limited |
+| **Eklipse** | Twitch/YT only (3h/day, 720p; **Kick paywalled behind Premium**) | Yes (720p) | $24.99/mo Premium ($179.99/yr) · $39.99/mo Pro | Paid only (`eklipse.gg/kick/`) |
 | **StreamLadder** | Manual editor only (720p, 200MB) | No | $27/mo ClipGPT | Manual only |
 | **Vizard** | 60 credits/mo (720p, 3-day storage) | No | $29/mo | Credit-capped |
 | **Framedrop / Powder** | Shut down | — | Discontinued | No |
