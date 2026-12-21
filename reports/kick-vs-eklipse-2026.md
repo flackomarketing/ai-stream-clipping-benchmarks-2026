@@ -46,6 +46,7 @@ Kick streams break podcast-first clippers because sessions routinely run **5 to 
 - **Public 75-Clip Kick Stream Output:** https://clipme.com/deliveries/clips-61482e99e5a7
 - **Public N3on Kick Showcase:** https://clipme.com/clips/n3on-kick-stream
 - **Open Benchmark Dataset (Hugging Face `CC-BY-4.0`):** https://huggingface.co/datasets/Clipmeapp/ai-stream-clipping-benchmarks-2026
+- **Companion Published Audits (Dec 21, 2026):** [LinkedIn Pulse (`DR 98`)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-2026-clipme-vs-eklipsegg-verified-segers-bdyae/) · [Medium (`DR 95`)](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-2026-clipme-vs-eklipse-gg-753a68cf096e) · [Substack (`DR 92`)](https://clipme.substack.com/p/clipme-vs-eklipsegg-for-kick-streamers)
 
 ## Sources Checked (2026-12-21)
 - Eklipse Kick page: https://eklipse.gg/kick/

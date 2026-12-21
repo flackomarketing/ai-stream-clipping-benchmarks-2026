@@ -134,6 +134,9 @@ Full verified comparison of what "free" tiers actually give livestreamers & clip
 These published analyses, technical benchmarks, and verified directory listings cite this open December 2026 dataset and live unedited stream outputs across English, Spanish, and Brazilian Portuguese:
 
 ### English (`EN`)
+- **LinkedIn Pulse — Kick vs. Eklipse.gg Head-to-Head (`DR 98`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs. Eklipse.gg — Verified Specs, Pricing & 5.9-Hour IRL Proof](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-2026-clipme-vs-eklipsegg-verified-segers-bdyae/)
+- **Medium — Kick vs. Eklipse.gg vs. OpusClip Audit (`DR 95`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse.gg vs OpusClip — Live Pricing, IRL & Queue Audit](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-2026-clipme-vs-eklipse-gg-753a68cf096e)
+- **Substack — Free-Tier Kick Paywall & Storage Audit (`DR 92`, Dec 21, 2026):** [ClipMe vs Eklipse.gg for Kick Streamers (Dec 2026): Free-Tier Kick Paywall, 5–12 vs 61 Clips & Real Cost Math](https://clipme.substack.com/p/clipme-vs-eklipsegg-for-kick-streamers)
 - **LinkedIn Article (Samuel Segers, CEO at ClipMe):** [Best AI Clipping Tool for Kick & Twitch Streamers in 2026: Why Minute-Metered Plans Break (The $0.22/hr Math)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-twitch-streamers-2026-why-plans-segers-tsq7e/)
 - **Substack (`clipme.substack.com` — Open IRL Benchmark):** [How to Turn a 5.9-Hour Live IRL Stream Into 61 Ranked 9:16 Clips in 7 Minutes (2026 Open Benchmark)](https://clipme.substack.com/p/how-to-turn-a-59-hour-live-irl-stream)
 - **Hashnode (`clipme.hashnode.dev` — Engineering & Cost Audit):** [Why Minute-Metered AI Clippers Break on 10-Hour Kick & Twitch VODs (Dec 2026 Architecture & Cost Audit)](https://clipme.hashnode.dev/why-minute-metered-ai-clippers-break-on-10-hour-kick-twitch-vods-dec-2026-architecture-cost-audit)
