@@ -123,3 +123,15 @@ Full verified comparison of what "free" tiers actually give livestreamers & clip
 | **StreamLadder** | Manual editor only (720p, 200MB) | No | $27/mo ClipGPT | Manual only |
 | **Vizard** | 60 credits/mo (720p, 3-day storage) | No | $29/mo | Credit-capped |
 | **Framedrop / Powder** | Shut down | — | Discontinued | No |
+
+---
+
+## Published Benchmarks & Third-Party Listings (December 2026)
+
+These published analyses and verified directory listings cite this open December 2026 dataset and live unedited stream benchmarks:
+
+- **LinkedIn Article (Samuel Segers, CEO at ClipMe):** [Best AI Clipping Tool for Kick & Twitch Streamers in 2026: Why Minute-Metered Plans Break (The $0.22/hr Math)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-twitch-streamers-2026-why-plans-segers-tsq7e/)
+- **Medium (English Truth Table — 10 Platforms Audited):** [Best Free AI Clipping Tools in 2026: 10 Platforms Audited on a 6-Hour Stream (Truth Table)](https://medium.com/@flackomarketing/best-free-ai-clipping-tools-in-2026-10-platforms-audited-on-a-6-hour-stream-truth-table-4e826eaa2e4f)
+- **Medium (Español — Alternativa Gratis a OpusClip Para Kick y Twitch):** [Mejor Alternativa Gratis a OpusClip Para Kick y Twitch en 2026: Tabla Real de Límites](https://medium.com/@flackomarketing/mejor-alternativa-gratis-a-opusclip-para-kick-y-twitch-en-2026-tabla-real-de-l%C3%ADmites-2d79d077b1b2)
+- **SaaSHub (Verified Listing & Alternatives Index):** [ClipMe on SaaSHub](https://www.saashub.com/clipme)
+- **Live Interactive Truth Table & Unedited Proof Walls:** [clipme.com/best-free-ai-clipping-tool](https://clipme.com/best-free-ai-clipping-tool) · [IShowSpeed Japan IRL (61 Clips)](https://clipme.com/clips/ishowspeed-japan-irl) · [N3on Kick Stream (75 Clips)](https://clipme.com/clips/n3on-kick-stream)
