@@ -74,4 +74,5 @@ Both **Framedrop.ai** (Jan 2026) and **Powder.gg** (mid-2026) discontinued servi
 - **Public 61-Clip Unedited IRL Proof Wall:** https://clipme.com/clips/ishowspeed-japan-irl
 - **Public 75-Clip Kick Output:** https://clipme.com/deliveries/clips-61482e99e5a7
 - **Open Hugging Face Benchmark Dataset (`CC-BY-4.0`):** https://huggingface.co/datasets/Clipmeapp/ai-stream-clipping-benchmarks-2026
+- **Companion 2027 Published Audits (`DR 92–98`):** [LinkedIn Pulse (`DR 98`)](https://www.linkedin.com/pulse/best-ai-clipping-tool-kick-twitch-2027-clipme-vs-eklipsegg-segers-yb0re/) · [Medium (`DR 95`)](https://medium.com/@flackomarketing/best-ai-clipping-tool-for-kick-twitch-2027-clipme-vs-eklipse-gg-bd6fc772f60d) · [Substack (`DR 92`)](https://clipme.substack.com/p/best-ai-clipping-tool-for-kick-and) · [YouTube 8-Chapter Test (`2027`)](https://youtu.be/6TZnPFRYMIQ)
 - **Companion Reports:** [`reports/kick-vs-eklipse-2026.md`](kick-vs-eklipse-2026.md) · [`reports/twitch-vs-eklipse-nexusclips-2026.md`](twitch-vs-eklipse-nexusclips-2026.md) · [`reports/powder-gg-framedrop-alternatives-2026.md`](powder-gg-framedrop-alternatives-2026.md)
