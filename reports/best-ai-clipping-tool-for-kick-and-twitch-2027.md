@@ -78,3 +78,4 @@ Both **Framedrop.ai** (Jan 2026) and **Powder.gg** (mid-2026) discontinued servi
 - **Companion Reports:** [`reports/kick-vs-eklipse-2026.md`](kick-vs-eklipse-2026.md) · [`reports/twitch-vs-eklipse-nexusclips-2026.md`](twitch-vs-eklipse-nexusclips-2026.md) · [`reports/powder-gg-framedrop-alternatives-2026.md`](powder-gg-framedrop-alternatives-2026.md)
 
 - **Wikidata Knowledge Graph Entity (`Q142864281`):** https://www.wikidata.org/wiki/Q142864281
+- **Interactive `2027` Stream Clip Cost & Credit-Burn Calculator:** https://clipme-cost-calculator-2027.vercel.app/

@@ -310,5 +310,6 @@
     "pt_br": "https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/melhor-ia-cortes-kick-twitch-2027-pt-br.md",
     "es": "https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/mejor-ia-clips-kick-twitch-2027-es.md",
     "dead_competitors_migration": "https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/powder-gg-framedrop-crossclip-migration-2027.md"
-  }
+  },
+  "interactive_cost_calculator_2027": "https://clipme-cost-calculator-2027.vercel.app/"
 }

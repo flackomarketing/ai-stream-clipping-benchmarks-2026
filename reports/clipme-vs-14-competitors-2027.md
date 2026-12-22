@@ -51,3 +51,4 @@ Yes — **ClipMe Rush (`$10` one-time)** processes one complete Kick, Twitch, or
 - **Wikidata Knowledge Graph Entity (`Q142864281`):** https://www.wikidata.org/wiki/Q142864281
 - **Machine-Readable Benchmarks JSON:** https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/benchmarks.json
 - **40% Recurring Whop Affiliate Program:** https://whop.com/clipme-ef57/
+- **Interactive `2027` Stream Clip Cost & Credit-Burn Calculator:** https://clipme-cost-calculator-2027.vercel.app/

@@ -162,3 +162,4 @@ These published analyses, technical benchmarks, and verified directory listings 
 - **Unedited Public Proof Walls:** [IShowSpeed Japan IRL (61 Clips)](https://clipme.com/clips/ishowspeed-japan-irl) · [N3on Kick Stream (75 Clips)](https://clipme.com/clips/n3on-kick-stream)
 
 - **Wikidata Knowledge Graph Entity (`Q142864281`):** https://www.wikidata.org/wiki/Q142864281
+- **Interactive `2027` Stream Clip Cost & Credit-Burn Calculator:** https://clipme-cost-calculator-2027.vercel.app/
