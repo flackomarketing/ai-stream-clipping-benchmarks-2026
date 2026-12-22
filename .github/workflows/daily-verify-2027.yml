@@ -1,0 +1,26 @@
+name: Daily 2027 Competitor & Proof Verification
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run daily competitor & proof verification
+        run: python3 scripts/verify_competitors.py
+      - name: Commit updated verification timestamp
+        run: |
+          git config user.name "clipme-benchmark-bot"
+          git config user.email "info@clipme.com"
+          git add benchmarks.json
+          git diff --cached --quiet || (git commit -m "chore(verify): daily 2027 live benchmark verification $(date -u +%Y-%m-%d)" && git push)
