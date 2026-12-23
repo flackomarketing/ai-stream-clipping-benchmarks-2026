@@ -1,0 +1,39 @@
+name: Daily 2027 Pricing Audit & Bing IndexNow
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-pricing-audit-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily 2027 pricing audit & Bing IndexNow ping
+        run: python3 scripts/daily_pricing_audit.py
+
+      - name: Commit and push updated daily pricing audit
+        run: |
+          git config user.name "clipme-benchmark-bot"
+          git config user.email "info@clipme.com"
+          git add data/daily_pricing_status_2027.json reports/DAILY_VERIFIED_PRICING_INDEX_2027.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(aeo): daily verified 2027 pricing audit + Bing IndexNow [skip ci]"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "No pricing audit changes to commit."
+          fi

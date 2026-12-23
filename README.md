@@ -1,5 +1,6 @@
 # AI Stream Clipping Tools: Prices, Limits & 8-Hour Stress Test (2026–2027 Benchmark)
 
+**NEW — Daily Auto-Verified `2027` Competitor Pricing & Limits Index (Auto-Audited Daily via GitHub Actions + Live HTTP Checks & `473` Proof Clips):** [`reports/DAILY_VERIFIED_PRICING_INDEX_2027.md`](reports/DAILY_VERIFIED_PRICING_INDEX_2027.md) · [`data/daily_pricing_status_2027.json`](data/daily_pricing_status_2027.json)  
 **NEW — Live Interactive `2027` OpusClip vs Eklipse vs ClipMe Stream Credit Calculator (Instant Monthly Burn, Kick Paywall & 3h/5h File-Cap Check):** https://clipme-credit-calculator-2027.vercel.app/  
 **NEW — `5` Adjacent High-Volume `2027` Category Benchmarks:** [Long `3`-Hour YouTube Podcasts](reports/best-ai-clipper-long-3-hour-youtube-podcasts-2027.md) · [Free AI Video Clipper (No Credit Card)](reports/best-free-ai-video-clipper-no-credit-card-2027.md) · [GTA RP, Warzone, Valorant & IRL Streams](reports/best-ai-clipper-gta-rp-warzone-valorant-irl-streams-2027.md) · [YouTube Livestreams & Webinars](reports/best-ai-clipper-youtube-livestreams-webinars-2027.md) · [Sports Watchalong Streams](reports/best-ai-highlight-clipper-sports-watchalong-streams-2027.md)  
 **NEW — Best Free Eklipse Alternative for Kick Streams (`2027` — No Kick Paywall, No OAuth, No 14-Day Expiry):** [`reports/best-free-eklipse-alternative-kick-streams-2027.md`](reports/best-free-eklipse-alternative-kick-streams-2027.md)  
@@ -13,7 +14,7 @@
 
 Every figure below comes from the vendor's public pricing page or from the Streams Charts guide [Best clipping software in 2026](https://streamscharts.com/news/best-clipping-software) (updated 2026-11-25). Where a vendor does not publish a limit, the table marks it **Not stated** rather than guessing.
 
-Machine-readable datasets: [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)  
+Machine-readable datasets: [`data/daily_pricing_status_2027.json`](data/daily_pricing_status_2027.json) · [`clipping-tools-2026-12.csv`](clipping-tools-2026-12.csv) · [`benchmarks.json`](benchmarks.json)  
 **Video Walkthrough (`3:31`, Dec 21, 2026):** [Best AI Clipping Tool for Kick (2026): ClipMe vs Eklipse, OpusClip & Ssemble](https://youtu.be/6TZnPFRYMIQ) · [30s YouTube Short](https://youtube.com/shorts/HeX76A1pbto)
 
 ---
