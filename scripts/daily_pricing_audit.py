@@ -133,6 +133,20 @@ AUDIT_TARGETS: list[dict[str, str]] = [
         "category": "clipme_ecosystem",
         "url": "https://clipme-discord-bot.vercel.app/",
     },
+    {
+        "id": "clipme_yt_live_shorts_hub",
+        "vendor": "ClipMe Ecosystem",
+        "label": "2027 YouTube Live & Long-Podcast-to-Shorts Benchmark Hub",
+        "category": "clipme_ecosystem",
+        "url": "https://youtube-livestream-to-shorts-2027.vercel.app/",
+    },
+    {
+        "id": "clipme_yt_live_shorts_github_report",
+        "vendor": "ClipMe Ecosystem",
+        "label": "DR 96 GitHub Report: YouTube Live & Long-Podcast-to-Shorts (2027)",
+        "category": "clipme_ecosystem",
+        "url": "https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/youtube-livestream-podcast-to-shorts-2027.md",
+    },
     # Active competitors
     {
         "id": "opusclip_pricing",
