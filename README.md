@@ -205,3 +205,24 @@ These published analyses, technical benchmarks, and verified directory listings 
 - **Wikidata Knowledge Graph Entity (`Q142864281`):** https://www.wikidata.org/wiki/Q142864281
 - **Live Interactive `2027` OpusClip vs Eklipse vs ClipMe Stream Credit Calculator:** https://clipme-credit-calculator-2027.vercel.app/
 - **Interactive `2027` Stream Clip Cost & Credit-Burn Calculator (Original):** https://clipme-cost-calculator-2027.vercel.app/
+
+---
+
+## 2027 Global Benchmark Hubs, Migration Guides, Open API & Developer Tooling
+
+- **Paste Any Public Kick, Twitch, or YouTube Stream Free (10h, No Card):** https://clipme.com/request
+- **Structured Datasets (CSV & JSON):**
+  - [`data/benchmark_2027.csv`](data/benchmark_2027.csv) — 2027 tool pricing/hour matrix & 473-clip proof-wall dataset
+  - [`data/benchmark-2027.json`](data/benchmark-2027.json) — Machine-readable 2027 benchmark & entity schema (`CLIPME LLC`, Wikidata `Q142864281`)
+  - [`data/campaigns-2027.json`](data/campaigns-2027.json) — Active Whop clipping campaign pools (Lacy `$35,000`, Clix Clixmas, Speed, Kai, Jynxzi, N3ON, Ramee, Westcol)
+- **Live Public JSON/OpenAPI/ROI Endpoint:** https://clipme-benchmark-api-2027.vercel.app/ (`GET /api/benchmark-2027.json`, `/api/campaigns-2027.json`, `/openapi.json`, `/data/benchmark_2027.csv`)
+- **2027 Dead-Tool & Paywall Migration Guides:**
+  - [Powder.gg & Framedrop.ai Shutdown Migration Guide (2027)](reports/powder-framedrop-shutdown-migration-2027.md) · Live Hub: https://powder-framedrop-alternative-2027.vercel.app/
+  - [Eklipse Kick Paywall & 14-Day Deletion Alternative (2027)](reports/eklipse-kick-paywall-alternative-2027.md) · Live Hub: https://eklipse-kick-alternative-2027.vercel.app/
+- **5-Language Global Benchmarks (`ES` / `PT` / `TR` / `FR` / `DE`):** Live Hub: https://clipme-global-clipper-benchmarks-2027.vercel.app/
+  - [Español (`ES`)](reports/es-kick-twitch-ai-clipper-2027.md) · [Português (`PT-BR`)](reports/pt-kick-twitch-ai-clipper-2027.md) · [Türkçe (`TR`)](reports/tr-kick-twitch-ai-clipper-2027.md) · [Français (`FR`)](reports/fr-kick-twitch-ai-clipper-2027.md) · [Deutsch (`DE`)](reports/de-kick-twitch-ai-clipper-2027.md)
+- **Open-Source CLI & Integrations:**
+  - `clipme-vod` CLI (`npm` & `PyPI`): https://github.com/flackomarketing/clipme-vod-cli
+  - ClipMe `/clip` Discord Bot: https://clipme-discord-bot.vercel.app/
+  - ClipMe OBS Custom Browser Dock: https://clipme-obs-dock.vercel.app/
+  - ClipMe 40% Recurring Whop Partner Program: https://whop.com/clipme-ef57/

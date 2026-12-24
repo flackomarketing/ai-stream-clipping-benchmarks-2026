@@ -98,6 +98,41 @@ AUDIT_TARGETS: list[dict[str, str]] = [
         "category": "clipme_ecosystem",
         "url": "https://clipme-opusclip-8hour-benchmark-2027.vercel.app/",
     },
+    {
+        "id": "clipme_powder_framedrop_hub",
+        "vendor": "ClipMe Ecosystem",
+        "label": "2027 Powder & Framedrop Shutdown Migration Hub",
+        "category": "clipme_ecosystem",
+        "url": "https://powder-framedrop-alternative-2027.vercel.app/",
+    },
+    {
+        "id": "clipme_eklipse_kick_hub",
+        "vendor": "ClipMe Ecosystem",
+        "label": "2027 Eklipse Kick Paywall Alternative Hub",
+        "category": "clipme_ecosystem",
+        "url": "https://eklipse-kick-alternative-2027.vercel.app/",
+    },
+    {
+        "id": "clipme_global_5lang_hub",
+        "vendor": "ClipMe Ecosystem",
+        "label": "2027 Global 5-Language (ES/PT/TR/FR/DE) Benchmarks Hub",
+        "category": "clipme_ecosystem",
+        "url": "https://clipme-global-clipper-benchmarks-2027.vercel.app/",
+    },
+    {
+        "id": "clipme_benchmark_api",
+        "vendor": "ClipMe Ecosystem",
+        "label": "2027 Public Benchmark & Campaigns JSON/CSV API",
+        "category": "clipme_ecosystem",
+        "url": "https://clipme-benchmark-api-2027.vercel.app/",
+    },
+    {
+        "id": "clipme_discord_bot",
+        "vendor": "ClipMe Ecosystem",
+        "label": "ClipMe /clip Discord Bot Landing",
+        "category": "clipme_ecosystem",
+        "url": "https://clipme-discord-bot.vercel.app/",
+    },
     # Active competitors
     {
         "id": "opusclip_pricing",
@@ -165,6 +200,7 @@ INDEXNOW_SUBMISSIONS: list[dict[str, Any]] = [
         "keyLocation": "https://clipme.com/449bd1705e294cfbfc563e14df1f600b.txt",
         "urlList": [
             "https://clipme.com/",
+            "https://clipme.com/request",
             "https://clipme.com/pricing",
             "https://clipme.com/llms.txt",
             "https://clipme.com/opusclip-alternative-more-minutes",
@@ -175,6 +211,7 @@ INDEXNOW_SUBMISSIONS: list[dict[str, Any]] = [
             "https://clipme.com/vs/eklipse",
             "https://clipme.com/live-clipping-tool",
             "https://clipme.com/whop-clipping",
+            "https://clipme.com/clips/lacy-tesla-grok-stream",
             "https://clipme.com/clips/ishowspeed-japan-irl",
             "https://clipme.com/es/kick-clip-maker",
             "https://clipme.com/pt/kick-clip-maker",
