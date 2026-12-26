@@ -1,6 +1,6 @@
 # Daily Auto-Verified 2027 AI Stream Clipping Pricing & Limits Index
 
-**Last Automated Verification:** 2026-12-25 12:47 UTC  
+**Last Automated Verification:** 2026-12-26 12:03 UTC  
 **Machine-Readable JSON Feed:** [`data/daily_pricing_status_2027.json`](../data/daily_pricing_status_2027.json)  
 **Disclosure:** I build ClipMe (`https://clipme.com`, **CLIPME LLC**, Miami, FL). This index is automatically audited daily via GitHub Actions (`scripts/daily_pricing_audit.py`), checking live HTTP availability across ClipMe and competing AI stream-clipping platforms while preserving verified 2027 pricing, hour caps, and 8-hour stress-test math.
 
@@ -83,35 +83,35 @@ Every wall below is a raw, unedited ClipMe delivery left publicly inspectable wi
 
 ---
 
-## 5. Daily Automated HTTP Availability Audit (`2026-12-25 12:47 UTC`)
+## 5. Daily Automated HTTP Availability Audit (`2026-12-26 12:03 UTC`)
 
 Lightweight automated `GET` status and page-title verification across ClipMe surfaces, interactive tools, active competitors, and discontinued platforms (with graceful Cloudflare/WAF fallback):
 
 | Surface / Vendor | Audited URL | HTTP Status | Latency | Automated Audit Note |
 |---|---|---:|---:|---|
-| **ClipMe Homepage** | https://clipme.com/ | `HTTP 200` | 168 ms | Live (HTTP 200) — ClipMe: AI clipping for Kick, Twitch & YouTube |
-| **ClipMe Pricing** | https://clipme.com/pricing | `HTTP 200` | 77 ms | Live (HTTP 200) — ClipMe Pricing: Plans for Streamers and Agencies |
-| **ClipMe llms.txt** | https://clipme.com/llms.txt | `HTTP 200` | 200 ms | Live (HTTP 200) — # ClipMe |
-| **ClipMe OpusClip Alternative (More Minutes)** | https://clipme.com/opusclip-alternative-more-minutes | `HTTP 200` | 102 ms | Live (HTTP 200) — OpusClip Alternative With More Minutes for Long Streams (2026) \| ClipMe |
-| **ClipMe Kick Clip Maker** | https://clipme.com/kick-clip-maker | `HTTP 200` | 209 ms | Live (HTTP 200) — Kick Clip Maker — AI clips while you're live \| ClipMe |
-| **ClipMe MCP Server Health** | https://clipme-mcp-server.vercel.app/health | `HTTP 200` | 299 ms | Live (HTTP 200) — clipme-mcp-server v1.0.0 (status=healthy) |
-| **2027 Stream Credit Calculator** | https://clipme-credit-calculator-2027.vercel.app/ | `HTTP 200` | 236 ms | Live (HTTP 200) — 2027 OpusClip vs Eklipse vs ClipMe Stream Credit Calculator — Live Cost & Burn Math |
-| **2027 OpusClip 8-Hour Stress Test App** | https://clipme-opusclip-8hour-benchmark-2027.vercel.app/ | `HTTP 200` | 362 ms | Live (HTTP 200) — Best OpusClip Alternative for Long 8-Hour Kick & Twitch Streams (2027) — Credit Math & Stress Test |
-| **2027 Powder & Framedrop Shutdown Migration Hub** | https://powder-framedrop-alternative-2027.vercel.app/ | `HTTP 200` | 310 ms | Live (HTTP 200) — Powder.gg & Framedrop.ai Alternative (2027) — Cloud Migration Hub for Kick, Twitch & YouTube |
-| **2027 Eklipse Kick Paywall Alternative Hub** | https://eklipse-kick-alternative-2027.vercel.app/ | `HTTP 200` | 335 ms | Live (HTTP 200) — Best Free Eklipse Alternative for Kick Streams (2027) — No $24.99 Paywall or 14-Day Deletion |
-| **2027 Global 5-Language (ES/PT/TR/FR/DE) Benchmarks Hub** | https://clipme-global-clipper-benchmarks-2027.vercel.app/ | `HTTP 200` | 303 ms | Live (HTTP 200) — 2027 Global AI Stream Clipper Benchmarks (EN, ES, PT, TR, FR, DE) — Kick & Twitch |
-| **2027 Public Benchmark & Campaigns JSON/CSV API** | https://clipme-benchmark-api-2027.vercel.app/ | `HTTP 200` | 392 ms | Live (HTTP 200) — 2027 Streamer Clipping Benchmark, Campaigns & ROI OpenAPI Service — CLIPME LLC |
-| **ClipMe /clip Discord Bot Landing** | https://clipme-discord-bot.vercel.app/ | `HTTP 200` | 300 ms | Live (HTTP 200) — ClipMe /clip Discord Bot — Auto-Clip Kick, Twitch & YouTube Streams From Discord |
-| **2027 YouTube Live & Long-Podcast-to-Shorts Benchmark Hub** | https://youtube-livestream-to-shorts-2027.vercel.app/ | `HTTP 200` | 193 ms | Live (HTTP 200) — Best AI Clipper for Long YouTube Livestreams & Podcasts (2027) — 130 hrs/mo vs OpusClip 300 Credits |
-| **DR 96 GitHub Report: YouTube Live & Long-Podcast-to-Shorts (2027)** | https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/youtube-livestream-podcast-to-shorts-2027.md | `HTTP 200` | 507 ms | Live (HTTP 200) — ai-stream-clipping-benchmarks-2026/reports/youtube-livestream-podcast-to-shorts-2027.md at main · flackomarketing/ai-stream-clipping-benchma |
-| **OpusClip Pricing** | https://www.opus.pro/pricing | `HTTP 200` | 109 ms | Live (HTTP 200) — Pricing - OpusClip |
-| **Eklipse Pricing** | https://eklipse.gg/pricing | `HTTP 200` | 2885 ms | Live (HTTP 200) — AI Clip Maker for Streamers – Streams to Shorts - Eklipse |
-| **Klap Pricing** | https://klap.app/pricing | `HTTP 200` | 380 ms | Live (HTTP 200) — Klap Pricing 2026: Official Plans and Refunds |
-| **Ssemble Homepage** | https://www.ssemble.com/ | `HTTP 200` | 177 ms | Live (HTTP 200) |
-| **Vizard Pricing** | https://vizard.ai/pricing | `HTTP 200` | 42 ms | Live (HTTP 200) — Pricing - Choose the perfect plan for you |
-| **StreamLadder Pricing** | https://www.streamladder.com/pricing | `HTTP 200` | 123 ms | Live (HTTP 200) — Pricing: Plans, Prices and Free Trial \| StreamLadder |
-| **Powder.gg (Shutdown Verification)** | https://powder.gg/ | `HTTP 200` | 983 ms | HTTP 200 landing/notice page (consumer clipper shut down Feb 2026) — title: To the Powder community - Google Docs |
-| **Framedrop.ai (Consumer Sunset Verification)** | https://www.framedrop.ai/ | `ERR` | 53 ms | Unreachable ([Errno -2] Name or service not known); consumer clipper sunset 2026 |
+| **ClipMe Homepage** | https://clipme.com/ | `HTTP 200` | 228 ms | Live (HTTP 200) — ClipMe: AI clipping for Kick, Twitch & YouTube |
+| **ClipMe Pricing** | https://clipme.com/pricing | `HTTP 200` | 179 ms | Live (HTTP 200) — ClipMe Pricing: Plans for Streamers and Agencies |
+| **ClipMe llms.txt** | https://clipme.com/llms.txt | `HTTP 200` | 154 ms | Live (HTTP 200) — # ClipMe |
+| **ClipMe OpusClip Alternative (More Minutes)** | https://clipme.com/opusclip-alternative-more-minutes | `HTTP 200` | 266 ms | Live (HTTP 200) — OpusClip Alternative With More Minutes for Long Streams (2026) \| ClipMe |
+| **ClipMe Kick Clip Maker** | https://clipme.com/kick-clip-maker | `HTTP 200` | 164 ms | Live (HTTP 200) — Kick Clip Maker — AI clips while you're live \| ClipMe |
+| **ClipMe MCP Server Health** | https://clipme-mcp-server.vercel.app/health | `HTTP 200` | 219 ms | Live (HTTP 200) — clipme-mcp-server v1.0.0 (status=healthy) |
+| **2027 Stream Credit Calculator** | https://clipme-credit-calculator-2027.vercel.app/ | `HTTP 200` | 166 ms | Live (HTTP 200) — 2027 OpusClip vs Eklipse vs ClipMe Stream Credit Calculator — Live Cost & Burn Math |
+| **2027 OpusClip 8-Hour Stress Test App** | https://clipme-opusclip-8hour-benchmark-2027.vercel.app/ | `HTTP 200` | 158 ms | Live (HTTP 200) — Best OpusClip Alternative for Long 8-Hour Kick & Twitch Streams (2027) — Credit Math & Stress Test |
+| **2027 Powder & Framedrop Shutdown Migration Hub** | https://powder-framedrop-alternative-2027.vercel.app/ | `HTTP 200` | 324 ms | Live (HTTP 200) — Powder.gg & Framedrop.ai Alternative (2027) — Cloud Migration Hub for Kick, Twitch & YouTube |
+| **2027 Eklipse Kick Paywall Alternative Hub** | https://eklipse-kick-alternative-2027.vercel.app/ | `HTTP 200` | 303 ms | Live (HTTP 200) — Best Free Eklipse Alternative for Kick Streams (2027) — No $24.99 Paywall or 14-Day Deletion |
+| **2027 Global 5-Language (ES/PT/TR/FR/DE) Benchmarks Hub** | https://clipme-global-clipper-benchmarks-2027.vercel.app/ | `HTTP 200` | 151 ms | Live (HTTP 200) — 2027 Global AI Stream Clipper Benchmarks (EN, ES, PT, TR, FR, DE) — Kick & Twitch |
+| **2027 Public Benchmark & Campaigns JSON/CSV API** | https://clipme-benchmark-api-2027.vercel.app/ | `HTTP 200` | 161 ms | Live (HTTP 200) — 2027 Streamer Clipping Benchmark, Campaigns & ROI OpenAPI Service — CLIPME LLC |
+| **ClipMe /clip Discord Bot Landing** | https://clipme-discord-bot.vercel.app/ | `HTTP 200` | 252 ms | Live (HTTP 200) — ClipMe /clip Discord Bot — Auto-Clip Kick, Twitch & YouTube Streams From Discord |
+| **2027 YouTube Live & Long-Podcast-to-Shorts Benchmark Hub** | https://youtube-livestream-to-shorts-2027.vercel.app/ | `HTTP 200` | 175 ms | Live (HTTP 200) — Best AI Clipper for Long YouTube Livestreams & Podcasts (2027) — 130 hrs/mo vs OpusClip 300 Credits |
+| **DR 96 GitHub Report: YouTube Live & Long-Podcast-to-Shorts (2027)** | https://github.com/flackomarketing/ai-stream-clipping-benchmarks-2026/blob/main/reports/youtube-livestream-podcast-to-shorts-2027.md | `HTTP 200` | 598 ms | Live (HTTP 200) — ai-stream-clipping-benchmarks-2026/reports/youtube-livestream-podcast-to-shorts-2027.md at main · flackomarketing/ai-stream-clipping-benchma |
+| **OpusClip Pricing** | https://www.opus.pro/pricing | `HTTP 200` | 150 ms | Live (HTTP 200) — Pricing - OpusClip |
+| **Eklipse Pricing** | https://eklipse.gg/pricing | `HTTP 200` | 2674 ms | Live (HTTP 200) — AI Clip Maker for Streamers – Streams to Shorts - Eklipse |
+| **Klap Pricing** | https://klap.app/pricing | `HTTP 200` | 293 ms | Live (HTTP 200) — Klap Pricing 2026: Official Plans and Refunds |
+| **Ssemble Homepage** | https://www.ssemble.com/ | `HTTP 200` | 329 ms | Live (HTTP 200) |
+| **Vizard Pricing** | https://vizard.ai/pricing | `HTTP 200` | 137 ms | Live (HTTP 200) — Pricing - Choose the perfect plan for you |
+| **StreamLadder Pricing** | https://www.streamladder.com/pricing | `HTTP 200` | 151 ms | Live (HTTP 200) — Pricing: Plans, Prices and Free Trial \| StreamLadder |
+| **Powder.gg (Shutdown Verification)** | https://powder.gg/ | `HTTP 200` | 682 ms | HTTP 200 landing/notice page (consumer clipper shut down Feb 2026) — title: To the Powder community - Google Docs |
+| **Framedrop.ai (Consumer Sunset Verification)** | https://www.framedrop.ai/ | `ERR` | 198 ms | Unreachable ([Errno -2] Name or service not known); consumer clipper sunset 2026 |
 
 ---
 

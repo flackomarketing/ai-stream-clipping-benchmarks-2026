@@ -1,8 +1,8 @@
 {
   "schema_version": "2027.1",
   "title": "Daily Auto-Audited 2027 AI Stream Clipping Pricing & Limits Index",
-  "last_verified_utc": "2026-12-25T12:47:12Z",
-  "last_verified_date": "2026-12-25",
+  "last_verified_utc": "2026-12-26T12:03:54Z",
+  "last_verified_date": "2026-12-26",
   "disclosure": "Maintained by Samuel Segers / ClipMe (https://clipme.com, CLIPME LLC, Miami, FL). All competitor figures reflect verified public pricing pages and documented limits.",
   "official_links": {
     "clipme_home": "https://clipme.com/",
@@ -35,9 +35,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "ClipMe: AI clipping for Kick, Twitch & YouTube",
-      "latency_ms": 168,
+      "latency_ms": 228,
       "status_note": "Live (HTTP 200) — ClipMe: AI clipping for Kick, Twitch & YouTube",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_pricing",
@@ -49,9 +49,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "ClipMe Pricing: Plans for Streamers and Agencies",
-      "latency_ms": 77,
+      "latency_ms": 179,
       "status_note": "Live (HTTP 200) — ClipMe Pricing: Plans for Streamers and Agencies",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_llms_txt",
@@ -63,9 +63,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "# ClipMe",
-      "latency_ms": 200,
+      "latency_ms": 154,
       "status_note": "Live (HTTP 200) — # ClipMe",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_opusclip_alt",
@@ -77,9 +77,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "OpusClip Alternative With More Minutes for Long Streams (2026) | ClipMe",
-      "latency_ms": 102,
+      "latency_ms": 266,
       "status_note": "Live (HTTP 200) — OpusClip Alternative With More Minutes for Long Streams (2026) | ClipMe",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_kick_maker",
@@ -91,9 +91,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Kick Clip Maker — AI clips while you're live | ClipMe",
-      "latency_ms": 209,
+      "latency_ms": 164,
       "status_note": "Live (HTTP 200) — Kick Clip Maker — AI clips while you're live | ClipMe",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_mcp_health",
@@ -105,9 +105,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "clipme-mcp-server v1.0.0 (status=healthy)",
-      "latency_ms": 299,
+      "latency_ms": 219,
       "status_note": "Live (HTTP 200) — clipme-mcp-server v1.0.0 (status=healthy)",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_credit_calculator",
@@ -119,9 +119,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "2027 OpusClip vs Eklipse vs ClipMe Stream Credit Calculator — Live Cost & Burn Math",
-      "latency_ms": 236,
+      "latency_ms": 166,
       "status_note": "Live (HTTP 200) — 2027 OpusClip vs Eklipse vs ClipMe Stream Credit Calculator — Live Cost & Burn Math",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_8h_benchmark",
@@ -133,9 +133,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Best OpusClip Alternative for Long 8-Hour Kick & Twitch Streams (2027) — Credit Math & Stress Test",
-      "latency_ms": 362,
+      "latency_ms": 158,
       "status_note": "Live (HTTP 200) — Best OpusClip Alternative for Long 8-Hour Kick & Twitch Streams (2027) — Credit Math & Stress Test",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_powder_framedrop_hub",
@@ -147,9 +147,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Powder.gg & Framedrop.ai Alternative (2027) — Cloud Migration Hub for Kick, Twitch & YouTube",
-      "latency_ms": 310,
+      "latency_ms": 324,
       "status_note": "Live (HTTP 200) — Powder.gg & Framedrop.ai Alternative (2027) — Cloud Migration Hub for Kick, Twitch & YouTube",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_eklipse_kick_hub",
@@ -161,9 +161,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Best Free Eklipse Alternative for Kick Streams (2027) — No $24.99 Paywall or 14-Day Deletion",
-      "latency_ms": 335,
+      "latency_ms": 303,
       "status_note": "Live (HTTP 200) — Best Free Eklipse Alternative for Kick Streams (2027) — No $24.99 Paywall or 14-Day Deletion",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_global_5lang_hub",
@@ -175,9 +175,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "2027 Global AI Stream Clipper Benchmarks (EN, ES, PT, TR, FR, DE) — Kick & Twitch",
-      "latency_ms": 303,
+      "latency_ms": 151,
       "status_note": "Live (HTTP 200) — 2027 Global AI Stream Clipper Benchmarks (EN, ES, PT, TR, FR, DE) — Kick & Twitch",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_benchmark_api",
@@ -189,9 +189,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "2027 Streamer Clipping Benchmark, Campaigns & ROI OpenAPI Service — CLIPME LLC",
-      "latency_ms": 392,
+      "latency_ms": 161,
       "status_note": "Live (HTTP 200) — 2027 Streamer Clipping Benchmark, Campaigns & ROI OpenAPI Service — CLIPME LLC",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_discord_bot",
@@ -203,9 +203,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "ClipMe /clip Discord Bot — Auto-Clip Kick, Twitch & YouTube Streams From Discord",
-      "latency_ms": 300,
+      "latency_ms": 252,
       "status_note": "Live (HTTP 200) — ClipMe /clip Discord Bot — Auto-Clip Kick, Twitch & YouTube Streams From Discord",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_yt_live_shorts_hub",
@@ -217,9 +217,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Best AI Clipper for Long YouTube Livestreams & Podcasts (2027) — 130 hrs/mo vs OpusClip 300 Credits",
-      "latency_ms": 193,
+      "latency_ms": 175,
       "status_note": "Live (HTTP 200) — Best AI Clipper for Long YouTube Livestreams & Podcasts (2027) — 130 hrs/mo vs OpusClip 300 Credits",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "clipme_yt_live_shorts_github_report",
@@ -231,9 +231,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "ai-stream-clipping-benchmarks-2026/reports/youtube-livestream-podcast-to-shorts-2027.md at main · flackomarketing/ai-stream-clipping-benchma",
-      "latency_ms": 507,
+      "latency_ms": 598,
       "status_note": "Live (HTTP 200) — ai-stream-clipping-benchmarks-2026/reports/youtube-livestream-podcast-to-shorts-2027.md at main · flackomarketing/ai-stream-clipping-benchma",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "opusclip_pricing",
@@ -245,9 +245,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Pricing - OpusClip",
-      "latency_ms": 109,
+      "latency_ms": 150,
       "status_note": "Live (HTTP 200) — Pricing - OpusClip",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "eklipse_pricing",
@@ -259,9 +259,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "AI Clip Maker for Streamers – Streams to Shorts - Eklipse",
-      "latency_ms": 2885,
+      "latency_ms": 2674,
       "status_note": "Live (HTTP 200) — AI Clip Maker for Streamers – Streams to Shorts - Eklipse",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "klap_pricing",
@@ -273,9 +273,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Klap Pricing 2026: Official Plans and Refunds",
-      "latency_ms": 380,
+      "latency_ms": 293,
       "status_note": "Live (HTTP 200) — Klap Pricing 2026: Official Plans and Refunds",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "ssemble_home",
@@ -287,9 +287,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "",
-      "latency_ms": 177,
+      "latency_ms": 329,
       "status_note": "Live (HTTP 200)",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "vizard_pricing",
@@ -301,9 +301,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Pricing - Choose the perfect plan for you",
-      "latency_ms": 42,
+      "latency_ms": 137,
       "status_note": "Live (HTTP 200) — Pricing - Choose the perfect plan for you",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "streamladder_pricing",
@@ -315,9 +315,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Pricing: Plans, Prices and Free Trial | StreamLadder",
-      "latency_ms": 123,
+      "latency_ms": 151,
       "status_note": "Live (HTTP 200) — Pricing: Plans, Prices and Free Trial | StreamLadder",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "powder_status",
@@ -329,9 +329,9 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "To the Powder community - Google Docs",
-      "latency_ms": 983,
+      "latency_ms": 682,
       "status_note": "HTTP 200 landing/notice page (consumer clipper shut down Feb 2026) — title: To the Powder community - Google Docs",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     },
     {
       "id": "framedrop_status",
@@ -343,9 +343,9 @@
       "http_status": 0,
       "reachable": false,
       "page_title": "",
-      "latency_ms": 53,
+      "latency_ms": 198,
       "status_note": "Unreachable ([Errno -2] Name or service not known); consumer clipper sunset 2026",
-      "checked_utc": "2026-12-25T12:47:12Z"
+      "checked_utc": "2026-12-26T12:03:54Z"
     }
   ],
   "locked_2027_benchmarks": {
@@ -624,7 +624,7 @@
       "http_status": 200,
       "ok": true,
       "note": "Accepted by Bing IndexNow",
-      "pinged_utc": "2026-12-25T12:47:12Z"
+      "pinged_utc": "2026-12-26T12:03:54Z"
     },
     {
       "endpoint": "https://www.bing.com/indexnow",
@@ -637,7 +637,7 @@
       "http_status": 200,
       "ok": true,
       "note": "Accepted by Bing IndexNow",
-      "pinged_utc": "2026-12-25T12:47:12Z"
+      "pinged_utc": "2026-12-26T12:03:54Z"
     }
   ]
 }
